@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+### Changed
+- Updates to extents for South Africa
 
 ## [1.5.1] - 2026-10-12
 ### Changed
